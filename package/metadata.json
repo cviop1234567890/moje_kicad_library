@@ -1,0 +1,32 @@
+{
+  "$schema": "https://go.kicad.org/pcm/schemas/v1",
+  "name": "Moje | Electronics and connectors",
+  "identifier": "local.moje.passives",
+  "type": "library",
+  "description": "Power, interface, sensing, analog, optoelectronics, passives and PCB connectors with local STEP models.",
+  "description_full": "Fourteen libraries with sourcing fields and an offline catalog. Keep the PCM_ prefix. See resources/README.md for migration, fine-pitch clearances and model limitations.",
+  "author": {
+    "name": "Moje library contributors",
+    "contact": {}
+  },
+  "resources": {
+    "KiCad libraries": "https://gitlab.com/kicad/libraries",
+    "JLCPCB catalog": "https://jlcpcb.com/parts",
+    "Mouser": "https://www.mouser.com/"
+  },
+  "license": "CC-BY-SA-4.0",
+  "tags": [
+    "smd",
+    "tht",
+    "connectors",
+    "analog",
+    "power"
+  ],
+  "versions": [
+    {
+      "version": "2.4.0",
+      "status": "testing",
+      "kicad_version": "10.0"
+    }
+  ]
+}
