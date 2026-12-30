@@ -8,7 +8,7 @@ permissions:
 jobs:
   import-package:
     if: github.repository == 'cviop1234567890/moje_kicad_library'
-    runs-on: ubuntu-24.04
+    runs-on: ubuntu-24.04-arm
     timeout-minutes: 20
     steps:
       - uses: actions/checkout@v6
@@ -23,6 +23,10 @@ jobs:
           git bundle verify "$bundle"
           git fetch --no-tags "$bundle" refs/heads/main
           test "$(git rev-parse FETCH_HEAD)" = 0ff428c0056247f168739bceb8ff1722b573e49e
+          if [ "$(git rev-parse origin/main:package 2>/dev/null || true)" = 7b763f18032db7aa68658518a4c5e5d88910c0e2 ]; then
+            echo "Package already imported"
+            exit 0
+          fi
           test "$(git rev-parse origin/main)" = 2d06b8bdff4955121b29d7dcbbf3d553817f1c6a
           git switch --detach origin/main
           git restore --source=0ff428c0056247f168739bceb8ff1722b573e49e --staged --worktree -- package
