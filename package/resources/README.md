@@ -1,6 +1,12 @@
-# Moje 2.4.0 • KiCad 10
+# Moje 2.4.2 • KiCad 10
 
-This testing release combines the supplied Moje and XT libraries. It contains 1,160 symbols, 647 footprints and 1,215 local STEP files. Start with [the offline catalog](catalog.html) to search by supplier code, package, application or electrical parameter. Expand a part to see its sourcing and model fields.
+This testing release combines the supplied Moje and XT libraries. It contains 1,173 symbols, 654 footprints and 1,222 local STEP files. Start with [the offline catalog](catalog.html) to search by supplier code, package, application or electrical parameter. Expand a part to see its sourcing and model fields.
+
+## 2.4.2 additions
+
+The controller_moje library adds 11 orderable entries and an open PCB solder bridge. See [the supplier table](controller_moje.csv). JLCPCB and distributor catalog links describe sourcing options only. Check inventory and lead times before ordering. The 54.9 kΩ part has an electrically equivalent DigiKey alternate from a different manufacturer. The PowerDI3333 FET and 0603 shunt may be backordered.
+
+Six footprints and the corresponding symbols derive from KiCad 10 libraries under the terms in [LICENSE.md](LICENSE.md). New local STEP models approximate body and terminal envelopes for visualization. Verify height, lead details, pin 1, current ratings, fusing and land patterns against manufacturer drawings before production. The solder bridge is a copper feature with no purchased component.
 
 ## Install and migrate
 
@@ -94,3 +100,4 @@ KiCad CLI 10.0.8 read all twelve symbol and footprint libraries and generated SV
 [Selection notes and discussions](Design-notes.md) cover power, protection and analog choices. For device-specific limits use the linked data sheet in the catalog.
 
 KiCad library contributors supplied [symbols](https://gitlab.com/kicad/libraries/kicad-symbols), [footprints](https://gitlab.com/kicad/libraries/kicad-footprints) and [3D packages](https://gitlab.com/kicad/libraries/kicad-packages3D). Adaptations include renamed symbols, part fields, local STEP paths and plug placement. See [LICENSE.md](LICENSE.md) for CC BY-SA 4.0 with the KiCad exception. Neutrik AG retains rights in its CAD data. The KiCad license does not grant rights to third-party manufacturer material. Check manufacturer terms before redistribution.
+

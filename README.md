@@ -2,6 +2,10 @@
 
 KiCad 10 symbols, footprints, STEP models and a searchable [catalog](package/resources/catalog.html). Open the downloaded catalog locally. See [library notes](package/resources/README.md) for ratings, stock codes, clearances and limitations.
 
+## 2.4.2
+
+Adds controller_moje and 12 catalog entries. [Supplier table](package/resources/controller_moje.csv) · [Package notes](package/resources/README.md). Check current stock and PCB fit before ordering.
+
 ## Install from the update feed
 
 After the first successful [release workflow](https://github.com/cviop1234567890/moje_kicad_library/actions/workflows/release.yml), open **Plugin and Content Manager → Repository → Manage → +**. Paste this URL.
@@ -10,7 +14,7 @@ After the first successful [release workflow](https://github.com/cviop1234567890
 https://github.com/cviop1234567890/moje_kicad_library/releases/latest/download/repository.json
 ```
 
-Select **Moje KiCad Library**, install **Moje | Electronics and connectors** and apply pending changes. Keep the default `PCM_` prefix and automatic library registration. Version 2.4.0 retains its original testing status. Back up local edits before switching from a local ZIP installation. If KiCad keeps the old installation associated with a local file, remove it in PCM and reinstall from the feed. Keep the identifier `local.moje.passives` unchanged so existing model paths resolve.
+Select **Moje KiCad Library**, install **Moje | Electronics and connectors** and apply pending changes. Keep the default `PCM_` prefix and automatic library registration. Version 2.4.2 retains its original testing status. Back up local edits before switching from a local ZIP installation. If KiCad keeps the old installation associated with a local file, remove it in PCM and reinstall from the feed. Keep the identifier `local.moje.passives` unchanged so existing model paths resolve.
 
 Enable package update checks at startup. When an update appears, choose **Update → Apply Pending Changes**. Review changes before refreshing symbols or footprints already placed in designs.
 
@@ -30,17 +34,18 @@ Enable package update checks at startup. When an update appears, choose **Update
 To import a future **complete** ZIP instead of editing individual files, start with a clean package directory, install the parser above and run the following from the repository root. This replaces the whole tracked package after checking its version and references. Review deletions before committing.
 
 ```sh
-git switch -c update-2.4.1
-python tools/import_zip.py ../Moje_KiCad_2.4.1.zip
+git switch -c update-2.4.3
+python tools/import_zip.py ../Moje_KiCad_2.4.3.zip
 python tools/build.py
 git add -A package
 git diff --cached --stat
-git commit -m "Update Moje to 2.4.1"
-git push -u origin update-2.4.1
+git commit -m "Update Moje to 2.4.3"
+git push -u origin update-2.4.3
 ```
 
-Use the actual next version in place of 2.4.1. Open a pull request into main. Do not commit generated ZIPs.
+Use the actual next version in place of 2.4.3. Open a pull request into main. Do not commit generated ZIPs.
 
 ## Attribution and publication
 
 Before public distribution, confirm redistribution rights for the [manufacturer CAD files](package/resources/neutrik-sources.csv), especially Neutrik assets. See the [package license](package/resources/LICENSE.md), [source notes](package/resources/README.md#validation-and-sources) and [XT credits](package/resources/XT-NOTICE.md). The KiCad license does not grant rights to third-party manufacturer material.
+

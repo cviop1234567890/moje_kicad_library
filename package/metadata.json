@@ -4,7 +4,7 @@
   "identifier": "local.moje.passives",
   "type": "library",
   "description": "Power, interface, sensing, analog, optoelectronics, passives and PCB connectors with local STEP models.",
-  "description_full": "Fourteen libraries with sourcing fields and an offline catalog. Keep the PCM_ prefix. See resources/README.md for migration, fine-pitch clearances and model limitations.",
+  "description_full": "Fifteen libraries with sourcing fields and an offline catalog. Keep the PCM_ prefix. See resources/README.md for migration, fine-pitch clearances and model limitations.",
   "author": {
     "name": "Moje library contributors",
     "contact": {}
@@ -24,7 +24,7 @@
   ],
   "versions": [
     {
-      "version": "2.4.1",
+      "version": "2.4.2",
       "status": "testing",
       "kicad_version": "10.0"
     }
